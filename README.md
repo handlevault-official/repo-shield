@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="./repo-shield.png" alt="Shield with a padlock, an MIT license card and a SECURITY.md card" width="600" />
+<img src="./assets/repo-shield.png" alt="Shield with a padlock, an MIT license card and a SECURITY.md card" width="600" />
 
 </div>
 
