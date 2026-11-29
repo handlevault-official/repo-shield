@@ -4,6 +4,8 @@
 
 <img src="./assets/repo-shield.png" alt="Shield with a padlock, an MIT license card and a SECURITY.md card" width="600" />
 
+[🌐 Open the App](https://handlevault-official.github.io/Repo-shield/) · [☕ Support on Ko-fi](https://ko-fi.com/handlevaultofficial)
+
 </div>
 
 This repository follows the **Crisp Suite Repo-Shield** standard, which includes:
