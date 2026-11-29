@@ -13,3 +13,12 @@ This repository follows the **Crisp Suite Repo-Shield** standard, which includes
 - 📜 **MIT License:** Clear terms for usage, modification, and commercial deployment.
 - 🔐 **Security Policy (`SECURITY.md`):** Guidelines for handling code integrity and vulnerability reporting.
 - 🧱 **Static Core:** Pure HTML/CSS/JavaScript architecture with no backend, which means no server-side attack surface.
+
+
+---
+
+<div align="center">
+
+Made with 💖 by **HandleVault Digital**
+
+</div>
